@@ -1,0 +1,12 @@
+{
+  "name": "indipop-replit-data-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "seed": "node server.cjs --seed"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  }
+}
